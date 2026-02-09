@@ -1,0 +1,13 @@
+[ defaults ]
+; nbfunc        comb-rule       gen-pairs       fudgeLJ fudgeQQ
+1               2               yes             0.5     0.8333333333
+
+[ atomtypes ]
+;name   bond_type     mass     charge   ptype   sigma         epsilon       Amb
+
+#include "Combine0.itp"
+[ system ]
+TEST
+[ molecules ]
+; Compound        nmols
+Combine0    1
